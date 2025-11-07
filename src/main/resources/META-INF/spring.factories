@@ -1,0 +1,2 @@
+org.springframework.boot.env.EnvironmentPostProcessor=ru.jdevflow.patterns.toutbox.configuration.EnvPostProcessor
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=ru.jdevflow.patterns.toutbox.configuration.SubmitterAutoConfiguration
