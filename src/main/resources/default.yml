@@ -1,0 +1,15 @@
+# Example default settings
+outbox:
+  default-submitter-enabled: true
+  default-with-error: true
+  submitters:
+    - name: stub
+      flow-settings: default
+  flow-settings:
+    default:
+      name: default
+      max-count-attempt: 4
+      next-attempt-times:
+        1: 30
+        2: 60
+        3: 90
